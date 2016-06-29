@@ -2,6 +2,9 @@
 
 VBA Scripts to automate managing burn downs and CR/WR statuses via NeoCQ exported data. Objective is to increase efficiency and reduce time costs by speeding up processes by an estimated 120%. Before automation, data parsing/processing efforts required a time allowance of ~1 hour. Following automation, processing time has been effectively reduced to ~30 seconds. More effort in progress to increase efficiency and reduce future time costs.
 
+###SET UP 
+I like to embed an control button into Sheet2 while keeping Sheet1 as the "Starting" page where the unfiltered/unprocessed exported data is placed. To embed an ActiveX button into a sheet, enable the 'Developer' Ribbon first. After that has been enabled, insert an ActiveX button. Right click the newly placed button, then go to 'Properties'. In the Properties screen, name the button 'Process_SubReleases' and the caption 'Process SubReleases' (or customize as you wish). Once you have done that, exit out then double click the newly embedded control button to bring up the Visual Basic IDE and insert the [code] (https://raw.githubusercontent.com/angelaCTO/XclVba/master/Process_SubRelases.vba).   
+
 ###NOTES
 
 **Optimization** - Disable all automatic application events until all sheets have been processed. Counts will update automatically upon completion. Once script has completed, application settings will to its original state. Embedded macros will resume updating data files and dependencies following the reset
