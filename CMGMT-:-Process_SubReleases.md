@@ -135,6 +135,6 @@ To disable annoying clipboard prompt
 Finally return application to its original state, resetting configurations altered in order to optimize initial run
 
 ###Further Information
-To review the script in full, please revisit [XclVba] (https://github.com/angelaCTO/XclVba) repository in the CMGT Folder (Coming Soon). More information can be found here regarding the [Excel-VBA Object Model] (https://msdn.microsoft.com/en-us/library/office/ff194068.aspx) which I definitely recommend looking through. 
+To review the script in full, please revisit [CMGMT_Tracker] (https://github.com/angelaCTO/CMGMT_Tracker) repository in the CMGT Folder (Coming Soon). More information can be found here regarding the [Excel-VBA Object Model] (https://msdn.microsoft.com/en-us/library/office/ff194068.aspx) which I definitely recommend looking through. 
 
 I welcome all suggestions, comments, and advice relating to improvement methods. You can contact me via PM or email (listed) 
