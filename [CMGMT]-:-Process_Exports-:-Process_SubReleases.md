@@ -1,15 +1,15 @@
-###OBJECTIVE
+### OBJECTIVE
 
 VBA Scripts to automate managing burn downs and CR/WR statuses via NeoCQ exported data. Objective is to increase efficiency and reduce time costs by speeding up processes by an estimated 120%. Before automation, data parsing/processing efforts required a time allowance of ~1 hour. Following automation, processing time has been effectively reduced to ~30 seconds. More effort in progress to increase efficiency and reduce future time costs.
 
-###SET UP 
+### SET UP 
 I like to embed an control button into Sheet2 while keeping Sheet1 as the "Starting" page where the unfiltered/unprocessed exported data is placed. To embed an ActiveX button into a sheet, enable the 'Developer' Ribbon first. After that has been enabled, insert an ActiveX button. Right click the newly placed button, then go to 'Properties'. In the Properties screen, name the button 'Process_SubReleases' and the caption 'Process SubReleases' (or customize as you wish). Once you have done that, exit out then double click the newly embedded control button to bring up the Visual Basic IDE and insert the [code] (https://raw.githubusercontent.com/angelaCTO/XclVba/master/Process_SubRelases.vba).   
 
-###NOTES
+### NOTES
 
 **Optimization** - Disable all automatic application events until all sheets have been processed. Counts will update automatically upon completion. Once script has completed, application settings will to its original state. Embedded macros will resume updating data files and dependencies following the reset
 
-###PROCESS
+### PROCESS
 
 Create the new workbook, macro-enabled. Save to a user-selected designated path and named according to specifications
 
@@ -134,7 +134,7 @@ To disable annoying clipboard prompt
 
 Finally return application to its original state, resetting configurations altered in order to optimize initial run
 
-###Further Information
+### Further Information
 To review the script in full, please revisit [CMGMT_Tracker] (https://github.com/angelaCTO/CMGMT_Tracker) repository in the CMGT Folder (Coming Soon). More information can be found here regarding the [Excel-VBA Object Model] (https://msdn.microsoft.com/en-us/library/office/ff194068.aspx) which I definitely recommend looking through. 
 
 I welcome all suggestions, comments, and advice relating to improvement methods. You can contact me via PM or email (listed) 
