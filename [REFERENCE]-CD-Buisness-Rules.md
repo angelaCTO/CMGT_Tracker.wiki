@@ -26,7 +26,7 @@
 10. CD CRs will have IWS Assessment validation prior to LoS Approval.
   - IWS Assessment done upfront by IPT prior to CD Creation
 
-11. All CD CRs LoS Approval - Kenny Swope
+11. All CD CRs LoS Approval - Kenny S
   - Edit: LoS Approval no longer required (06/16)
 
 12. All CD WRs will be the state of "Verified" prior to LoS
