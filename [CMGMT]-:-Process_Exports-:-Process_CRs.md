@@ -1,6 +1,6 @@
 ###OBJECTIVE
 
-VBA Scripts to automate managing burn downs and CR/WR statuses via NeoCQ exported data. Objective is to increase efficiency and reduce time costs by speeding up processes by an estimated 120%. Before automation, data parsing/processing efforts required a time allowance of ~1 hour. Following automation, processing time has been effectively reduced to ~30 seconds. More effort in progress to increase efficiency and reduce future time costs.
+VBA Scripts to automate managing burn downs and CR/WR statuses via NeoCQ exported data. Objective is to increase efficiency and reduce time costs by speeding up processes by an estimated 120%. Before automation, data parsing/processing efforts required a time allowance of ~1 hour. Following automation, processing time has been effectively reduced to something between 1 - 15 seconds depending on the number of records submitted. Effort in progress to increase efficiency and reduce future time costs.
 
 ###SET UP 
 
